@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap');
+
+/* 🎨 Paleta San Valentín */
+:root {
+  --rosa: #ebdfe1;
+  --rosa-claro: #f390ae;
+  --rojo: #e63946;
+  --vino: #7a1f3d;
+  --blanco: #b724f1;
+  --fondo: #9c4b66;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🌸 Fondo general */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e41b5e, #ffe6f0);
+  color: var(--vino);
+  line-height: 1.7;
+}
+
+/* 💖 HERO */
+.hero {
+  background: linear-gradient(135deg, var(--rosa), var(--rojo));
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-bottom-left-radius: 45px;
+  border-bottom-right-radius: 45px;
+  box-shadow: 0 12px 30px rgba(255, 111, 145, 0.45);
+}
+
+.hero h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  opacity: 0.95;
+}
+
+/* 💌 MENÚ */
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+
+.menu a {
+  text-decoration: none;
+  background: var(--blanco);
+  color: var(--rosa);
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background: var(--rosa-claro);
+  transform: translateY(-3px) scale(1.05);
+}
+
+/* 📄 CONTENIDO */
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* 💝 TARJETAS */
+.card {
+  background: var(--blanco);
+  padding: 30px;
+  margin-bottom: 35px;
+  border-radius: 28px;
+  box-shadow: 0 14px 35px rgba(0,0,0,0.12);
+  animation: aparecer 0.6s ease;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card h2 {
+  color: var(--rosa);
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+}
+
+/* ✍️ TEXTAREA */
+textarea {
+  width: 100%;
+  min-height: 140px;
+  border-radius: 18px;
+  border: 2px solid var(--rosa-claro);
+  padding: 18px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  resize: vertical;
+  background: #ffffff;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: var(--rosa);
+  box-shadow: 0 0 0 3px rgba(255, 111, 145, 0.25);
+}
+
+/* 💘 SECCIÓN PREGUNTA */
+.pregunta {
+  text-align: center;
+}
+
+.pregunta p {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+/* 💗 BOTONES */
+.botones {
+  margin-top: 20px;
+}
+
+.botones button {
+  background: var(--rosa);
+  color: rgb(226, 55, 55);
+  border: none;
+  padding: 14px 26px;
+  margin: 10px;
+  border-radius: 35px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 6px 18px rgba(255, 111, 145, 0.45);
+}
+
+.botones button:hover {
+  background: var(--rojo);
+  transform: scale(1.1);
+}
+
+/* 💬 RESPUESTA */
+#resultado {
+  margin-top: 22px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--vino);
+}
+
+/* 🌹 FOOTER */
+footer {
+  background: linear-gradient(135deg, var(--rosa), var(--rojo));
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 22px;
+  margin-top: 40px;
+  border-top-left-radius: 45px;
+  border-top-right-radius: 45px;
+  font-family: 'Pacifico', cursive;
+  font-size: 1.2rem;
+}
+
+/* 💕 CORAZONES DECORATIVOS */
+body::before {
+  content: "❤ ❤ ❤ ❤ ❤";
+  position: fixed;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255, 13, 70, 0.25);
+  font-size: 1.3rem;
+  letter-spacing: 18px;
+  pointer-events: none;
+}
