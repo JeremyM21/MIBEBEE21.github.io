@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi San Valentín 💖</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>💘 Mi primera pagina hecha para ti mami🥺</h1>
+  <p>La hago porque yo te amo mucho y quiero demostrarte mi amor de una forma diferente </p>
+
+<nav class="menu">
+  <a href="#mensaje">Mensaje</a>
+  <a href="#recuerdos">Recuerdos</a>
+  <a href="#razones">Razones</a>
+  <a href="#pregunta">¿Quieres ser mi San Valentín?</a>
+</nav>
+
+<main>
+
+  <section id="mensaje" class="card">
+    <h2>💌 Mensaje especial</h2>
+    <textarea placeholder="Mi negra quiero decirte que te amo como no tienes idea y soy muy afortnado de tenerte en mi vida,
+tu eres el amor de mi vida mami , tu me gustas como no tienes idea y quiero hacerte feliz siempre,  porque tu eres mi sueño
+hecho realidad ,la mujer que siempre quise y ahora que te tengo , no te quiero perder por nada del mundo , poorque tu me haces
+muy feliz , y yo quiero que tu seas esa mujer que me acompañe siempre y me vea cumplir todas mis metas , que mejoremos juntos
+riamos juntos,  lloremos juntos , que hagamos de todo pero juntos, porque yo quiero estar junto a ti toda mi vida.
+TE AMO MI CACHETONA 💖"></textarea>
+  </section>
+
+  <section id="recuerdos" class="card">
+    <h2>🌸 Nuestros recuerdos</h2>
+    <textarea placeholder="Hice esta seccion mas que nada por los momentos lindos que hemos tenido , y este seria nuestro segundo
+san valentin , en el tiempo que hemos estado juntos , hemos tenido muchos recuerdos lindos , nuestro primer san valentin, tu cumpleaños
+uno de mis dias favoritos , nuestro primer año de novios , negra soy muy afortnado de tenerte y que seas mi mujer , de poder ser yo con 
+quien crees recuerdos nuevos e inolvidables o como aquellas veces que hacemos el amor con amor y nos llenamos de mucho amor en en esos
+momentos que nos quedamos viendo y son muy lindos , te amo mami , estemos juntos siempre y tengamos muchos recuerdos mas. 💖💖"></textarea>
+  </section>
+
+  <section id="razones" class="card">
+    <h2>❤️ Razones por las que eres especial</h2>
+    <textarea placeholder="Eres especial por muchas razones mami , porque me aguantas , me consientes , me entiendes , 
+me dejas ser yo mismo , me das el amor que siempre quise , y eres la mujer que siempre soñe negra, tu eres especial en
+todos los aspectos , eres maravillosa , unica y especial, te amo hoy, mañana y siempre mi negra 💖"></textarea>
+  </section>
+
+  <section id="pregunta" class="card pregunta">
+    <h2>💖 ¿Quieres ser mi San Valentín?</h2>
+    <p>MI GORDITA BELLA </p>
+
+    <div class="botones">
+      <button onclick="respuesta('sí')">💘 Sí</button>
+      <button onclick="respuesta('no')">💔 No  </button>
+    </div>
+
+    <p id="resultado"></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Mi Negra 💖 </p>
+</footer>
+
+<script>
+  function respuesta(opcion) {
+    const resultado = document.getElementById("resultado");
+    if (opcion === "sí") {
+      resultado.textContent = "💖 Gracias mi negra, este seria nuestro segundo san valentin, y vamos por muchisimos mas 💖💖";
+    } else {
+      resultado.textContent = "okkkkkkkkkkkkkkkkk 💔💔💔💔";
+    }
+  }
+</script>
+
+</body>
+</html>
